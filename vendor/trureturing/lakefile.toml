@@ -1,0 +1,7 @@
+name = "trureturing_landau"
+version = "0.1.0"
+defaultTargets = ["LandauSource"]
+
+[[lean_lib]]
+name = "LandauSource"
+roots = ["D5.S3.Analytic.Laplace.AbscissaSingularity", "D5.S3.Analytic.Laplace.NonnegativeContinuation"]

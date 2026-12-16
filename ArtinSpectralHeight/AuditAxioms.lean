@@ -1,0 +1,67 @@
+import ArtinSpectralHeight.ASHCanonicalEulerArtin
+import ArtinSpectralHeight.ASHDeterminantArtin
+import ArtinSpectralHeight.ASHCyclicArtin
+import ArtinSpectralHeight.ASHActualArtin
+import ArtinSpectralHeight.ASHProjectiveHeight
+import ArtinSpectralHeight.ASHScalarValuation
+import ArtinSpectralHeight.ASHNumberFieldSource
+import ArtinSpectralHeight.EulerEigenProduct
+import ArtinSpectralHeight.ASHLocalArtin
+import ArtinSpectralHeight.ASHWeightedArtin
+import ArtinSpectralHeight.ASHArtin
+import ArtinSpectralHeight.ArchSourceGrid
+import ArtinSpectralHeight.ASHBand
+import ArtinSpectralHeight.ASHLocalContact
+import ArtinSpectralHeight.CanonicalTheorem
+import ArtinSpectralHeight.Primitive
+import ArtinSpectralHeight.ArchEntropy
+import ArtinSpectralHeight.Inertia
+import ArtinSpectralHeight.EulerPacketRegression
+
+-- These entries are a build target, not a manual assertion about the output.
+#print axioms ArtinSpectralHeight.le_after_mesh_limit
+#print axioms ArtinSpectralHeight.oneSided_of_affine
+#print axioms ArtinSpectralHeight.landau_continue
+#print axioms ArtinSpectralHeight.laplace_triangular_window
+#print axioms ArtinSpectralHeight.rightRegular_of_landau
+#print axioms ArtinSpectralHeight.artin_of_landau_and_classical_induction
+#print axioms ArtinSpectralHeight.Frobenius.signed_character
+#print axioms ArtinSpectralHeight.oneSided_of_spectral
+#print axioms ArtinSpectralHeight.artin_of_oneSidedWindowBound
+#print axioms ArtinSpectralHeight.artin_of_independent_orders
+#print axioms ArtinSpectralHeight.normalized_artin_of_independent_orders
+#print axioms ArtinSpectralHeight.normalized_artin_of_frobenius_packets
+#print axioms ArtinSpectralHeight.Inertia.coeff_eq_trace
+
+#print axioms ArtinSpectralHeight.normalized_artin_of_presented_inertia
+#print axioms ArtinSpectralHeight.packetAmp_inertia_trace
+#print axioms ArtinSpectralHeight.Signed.PresentedOrders.toIndependentOrders
+#print axioms ArtinSpectralHeight.normalized_artin_of_representations
+#print axioms ArtinSpectralHeight.Signed.presentedOrders_of_standard
+#print axioms ArtinSpectralHeight.Inertia.logCond_beta
+#print axioms ArtinSpectralHeight.Archimedean.entry_diagonal
+#print axioms ArtinSpectralHeight.normalized_artin_of_spectral_height
+#print axioms ArtinSpectralHeight.normalized_artin_of_theorem10_2
+#print axioms ArtinSpectralHeight.normalized_artin_of_galois_source
+#print axioms ArtinSpectralHeight.normalized_artin_of_local_source
+#print axioms ArtinSpectralHeight.Archimedean.literalArch_eq
+#print axioms ArtinSpectralHeight.Signed.SourceIndependentOrders.toAxis
+#print axioms ArtinSpectralHeight.ASHBand.sum_discount_baseWidth
+#print axioms ArtinSpectralHeight.normalized_artin_of_weighted_local_source
+#print axioms ArtinSpectralHeight.normalized_artin_of_ash_local_fields
+#print axioms ArtinSpectralHeight.ASHBand.GlobalPresentation.contact_matches
+#print axioms ArtinSpectralHeight.ASHBand.GlobalPresentation.localDifferent_eq
+#print axioms ArtinSpectralHeight.ASHBand.normalized_artin_of_number_field
+#print axioms ArtinSpectralHeight.ASHBand.RamifiedFamily.assemble_beta
+#print axioms ArtinSpectralHeight.ASHBand.meshBands_zero_gain
+#print axioms ArtinSpectralHeight.ASHResidue.NumberFieldData.allRamification
+#print axioms ArtinSpectralHeight.ASHResidue.NumberFieldData.label_factors_through_source
+#print axioms ArtinSpectralHeight.ASHNumberField.height_smul
+#print axioms ArtinSpectralHeight.Signed.ASHJet.Band.scalarPivotLaw_of_cyclicValuationsWithUnits
+#print axioms ArtinSpectralHeight.EulerEigenData.hasProd_eulerGerm
+#print axioms ArtinSpectralHeight.ASHBand.normalized_artin_of_number_field_cyclic
+#print axioms ArtinSpectralHeight.Signed.ASHJet.pivotObstructionEquiv
+#print axioms ArtinSpectralHeight.DeterminantEulerModel.hasProd
+#print axioms ArtinSpectralHeight.ASHBand.normalized_artin_from_determinant_euler
+#print axioms ArtinSpectralHeight.ASHResidue.NumberFieldData.determinantEulerModel
+#print axioms ArtinSpectralHeight.ASHBand.normalized_artin_from_canonical_det_product
