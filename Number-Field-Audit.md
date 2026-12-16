@@ -8,6 +8,9 @@ finite Galois extension of ℚ at the spectral-height stage; the final
 Artin functions. This is an implication with explicit inputs, not a
 claim that all of Artin theory has been developed inside Lean.
 
+The [Witt and volume supplement](Witt-Volume-Audit.md) records which of the
+local-input conversions below have since been checked.
+
 ## Verified from concrete objects
 
 - Actual prime ideals over a rational prime in the ring of integers,

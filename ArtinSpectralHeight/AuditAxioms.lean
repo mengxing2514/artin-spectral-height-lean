@@ -1,3 +1,5 @@
+import ArtinSpectralHeight.ASHTiltDivisibility
+import ArtinSpectralHeight.ASHFontaineArtin
 import ArtinSpectralHeight.ASHCanonicalEulerArtin
 import ArtinSpectralHeight.ASHDeterminantArtin
 import ArtinSpectralHeight.ASHCyclicArtin
@@ -65,3 +67,14 @@ import ArtinSpectralHeight.EulerPacketRegression
 #print axioms ArtinSpectralHeight.ASHBand.normalized_artin_from_determinant_euler
 #print axioms ArtinSpectralHeight.ASHResidue.NumberFieldData.determinantEulerModel
 #print axioms ArtinSpectralHeight.ASHBand.normalized_artin_from_canonical_det_product
+
+#print axioms ArtinSpectralHeight.Signed.ASHJet.kernel_eq_span_of_tilt_reduction
+#print axioms ArtinSpectralHeight.Signed.ASHJet.componentParameter_kernel
+#print axioms ArtinSpectralHeight.Signed.ASHJet.Band.EvaluationInput.toArithmeticCyclicInput
+#print axioms ArtinSpectralHeight.ASHBand.sourceAxisVolume_eq_meshBands
+#print axioms ArtinSpectralHeight.ASHBand.normalized_artin_from_local_evaluation
+#print axioms ArtinSpectralHeight.ASHBand.sourceFixedAxisVolume_eq_paddedMesh
+#print axioms ArtinSpectralHeight.ASHBand.normalized_artin_from_literal_axis_volume
+
+#print axioms ArtinSpectralHeight.ASHBand.source_active_shift_lt
+#print axioms ArtinSpectralHeight.Signed.ASHJet.kernel_eq_span_of_valuation_lifts

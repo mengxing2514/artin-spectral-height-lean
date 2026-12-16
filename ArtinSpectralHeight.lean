@@ -54,3 +54,6 @@ import ArtinSpectralHeight.ASHDeterminantArtin
 import ArtinSpectralHeight.ArtinEulerLocal
 import ArtinSpectralHeight.ArtinEulerNumberField
 import ArtinSpectralHeight.ASHCanonicalEulerArtin
+import ArtinSpectralHeight.ASHFontaineArtin
+import ArtinSpectralHeight.ASHLiteralVolume
+import ArtinSpectralHeight.ASHTiltDivisibility
